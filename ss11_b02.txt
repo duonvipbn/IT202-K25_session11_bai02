@@ -1,0 +1,7 @@
+CALL AddInventory(10, -500);
+
+SELECT item_id, item_name, stock_quantity 
+FROM Inventory 
+WHERE item_id = 10;
+
+Lệnh UPDATE sử dụng stock_quantity = stock_quantity + p_quantity. Do không có  kiểm tra đầu vào khi cộng trở thành số âm
